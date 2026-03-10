@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-10T10:34:58 CDT" name="Suite" finished-at="2026-03-10T10:35:03 CDT" duration-ms="5136">
+    <groups>
+    </groups>
+    <test started-at="2026-03-10T10:34:58 CDT" name="Test" finished-at="2026-03-10T10:35:03 CDT" duration-ms="5136">
+      <class name="com.seleniumjava.seleniumjava.LandingTest">
+        <test-method signature="loginTest()[pri:0, instance:com.seleniumjava.seleniumjava.LandingTest@1bb5a082]" started-at="2026-03-10T10:34:58 CDT" name="loginTest" finished-at="2026-03-10T10:35:03 CDT" duration-ms="5103" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginTest -->
+      </class> <!-- com.seleniumjava.seleniumjava.LandingTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
